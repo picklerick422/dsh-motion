@@ -1,6 +1,6 @@
 {
   "name": "dsh-motion",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Liquid-glass popup and overlay motion for DeepSeek Harness: spring clip-morph entrances, coherent hover bubbles, image-zoom FLIP and a live-preview settings page.",
   "type": "module",
   "main": "./lib/index.js",
